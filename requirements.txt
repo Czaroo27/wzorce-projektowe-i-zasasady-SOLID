@@ -1,0 +1,5 @@
+# Brak zewnętrznych zależności - projekt używa tylko biblioteki standardowej
+# statistics - moduł wbudowany
+# functools - moduł wbudowany
+# typing - moduł wbudowany
+# abc - moduł wbudowany
